@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "roadmap-collections",
+    "title": "Shared collections",
+    "summary": "Keep a shared set of reading close to the team.",
+    "content": "## The idea\n\nKeep a shared set of reading close to the team.\n\n### What we are exploring\n\nKeep the interaction understandable, make the defaults useful, and leave a clear explanation when an action affects someone else.\n\n### About this roadmap\n\nNorthstar is a fictional product. These items illustrate status-driven content, not promises about Whiz features.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-roadmap"],
+    "metadata": {
+      "starter": "roadmap",
+      "kind": "feature",
+      "stage": "Building",
+      "theme": "Collaboration",
+      "quarter": "Q1 2027"
+    }
+  },
+  {
+    "slug": "roadmap-exports",
+    "title": "Portable exports",
+    "summary": "Take an archive with you in an ordinary, readable format.",
+    "content": "## The idea\n\nTake an archive with you in an ordinary, readable format.\n\n### What we are exploring\n\nKeep the interaction understandable, make the defaults useful, and leave a clear explanation when an action affects someone else.\n\n### About this roadmap\n\nNorthstar is a fictional product. These items illustrate status-driven content, not promises about Whiz features.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-roadmap"],
+    "metadata": {
+      "starter": "roadmap",
+      "kind": "feature",
+      "stage": "Planned",
+      "theme": "Portability",
+      "quarter": "Q1 2027"
+    }
+  },
+  {
+    "slug": "roadmap-quiet",
+    "title": "Quiet hours",
+    "summary": "Make notifications respect the shape of a working day.",
+    "content": "## The idea\n\nMake notifications respect the shape of a working day.\n\n### What we are exploring\n\nKeep the interaction understandable, make the defaults useful, and leave a clear explanation when an action affects someone else.\n\n### About this roadmap\n\nNorthstar is a fictional product. These items illustrate status-driven content, not promises about Whiz features.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-roadmap"],
+    "metadata": {
+      "starter": "roadmap",
+      "kind": "feature",
+      "stage": "Exploring",
+      "theme": "Focus",
+      "quarter": "Later"
+    }
+  },
+  {
+    "slug": "roadmap-search",
+    "title": "Exact phrase search",
+    "summary": "Find the sentence you remember, not just a similar word.",
+    "content": "## The idea\n\nFind the sentence you remember, not just a similar word.\n\n### What we are exploring\n\nKeep the interaction understandable, make the defaults useful, and leave a clear explanation when an action affects someone else.\n\n### About this roadmap\n\nNorthstar is a fictional product. These items illustrate status-driven content, not promises about Whiz features.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-roadmap"],
+    "metadata": {
+      "starter": "roadmap",
+      "kind": "feature",
+      "stage": "Shipped",
+      "theme": "Focus",
+      "quarter": "Q4 2026"
+    }
+  },
+  {
+    "slug": "roadmap-access",
+    "title": "Clearer keyboard paths",
+    "summary": "Visible focus and predictable navigation across the product.",
+    "content": "## The idea\n\nVisible focus and predictable navigation across the product.\n\n### What we are exploring\n\nKeep the interaction understandable, make the defaults useful, and leave a clear explanation when an action affects someone else.\n\n### About this roadmap\n\nNorthstar is a fictional product. These items illustrate status-driven content, not promises about Whiz features.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-roadmap"],
+    "metadata": {
+      "starter": "roadmap",
+      "kind": "feature",
+      "stage": "Shipped",
+      "theme": "Accessibility",
+      "quarter": "Q4 2026"
+    }
+  },
+  {
+    "slug": "roadmap-roles",
+    "title": "Collection roles",
+    "summary": "Make the difference between reading and editing easy to understand.",
+    "content": "## The idea\n\nMake the difference between reading and editing easy to understand.\n\n### What we are exploring\n\nKeep the interaction understandable, make the defaults useful, and leave a clear explanation when an action affects someone else.\n\n### About this roadmap\n\nNorthstar is a fictional product. These items illustrate status-driven content, not promises about Whiz features.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-roadmap"],
+    "metadata": {
+      "starter": "roadmap",
+      "kind": "feature",
+      "stage": "Planned",
+      "theme": "Collaboration",
+      "quarter": "Q2 2027"
+    }
+  }
+]

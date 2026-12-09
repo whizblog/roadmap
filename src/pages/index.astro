@@ -1,0 +1,103 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getPosts, formatDate } from '../lib/content.js';
+import { withBase } from '../lib/paths.js';
+import { renderMarkdown } from '../../lib/markdown.mjs';
+const posts = await getPosts();
+const stages = ['Exploring', 'Planned', 'Building', 'Shipped'],
+  themes = [...new Set(posts.map((p) => p.metadata.theme))];
+---
+
+<Layout>
+  <section class="roadmap-masthead container">
+    <div>
+      <span class="eyebrow">NORTHSTAR / A FICTIONAL PRODUCT ROADMAP</span>
+      <h1>
+        A little direction.
+        <br />A lot of possibility.
+      </h1>
+    </div>
+    <p>
+      What we’re considering, what we’re making, and what has found its way out
+      into the world.
+    </p>
+  </section>
+  <section class="container roadmap-app" id="collection">
+    <div class="roadmap-toolbar">
+      <label for="roadmap-filter">
+        Focus on
+        <select id="roadmap-filter">
+          <option value="all">Every theme</option>
+          {themes.map((t) => (
+            <option>{t}</option>
+          ))}
+        </select>
+      </label>
+      <p class="live-result" id="roadmap-count" aria-live="polite"></p>
+      <span class="page-note">
+        A public view of authored plans. No drag-and-drop writes.
+      </span>
+    </div>
+    <div class="board-scroll">
+      <div class="roadmap-board">
+        {stages.map((s, i) => (
+          <section class={'board-column stage-' + i}>
+            <div class="column-title">
+              <h2>{s}</h2>
+              <span data-stage-count>
+                {posts.filter((p) => p.metadata.stage === s).length}
+              </span>
+            </div>
+            <div class="column-cards">
+              {posts
+                .filter((p) => p.metadata.stage === s)
+                .map((p) => (
+                  <article
+                    class="feature-card"
+                    data-feature
+                    data-theme={p.metadata.theme}
+                  >
+                    <span class="tag">{p.metadata.theme}</span>
+                    <h3>
+                      <button data-open={p.slug}>{p.title}</button>
+                    </h3>
+                    <p>{p.summary}</p>
+                    <footer>
+                      {p.metadata.quarter}
+                      <a href={withBase('/entry/' + p.slug + '/')}>
+                        Read detail
+                      </a>
+                    </footer>
+                  </article>
+                ))}
+            </div>
+          </section>
+        ))}
+      </div>
+    </div>
+    <p class="empty" id="board-empty" hidden>
+      No roadmap items match this theme.
+    </p>
+    {posts.map((p) => (
+      <dialog
+        class="feature-dialog"
+        id={p.slug}
+        aria-labelledby={'title-' + p.slug}
+      >
+        <button
+          class="dialog-close"
+          data-close
+          aria-label="Close feature details"
+        >
+          Close
+        </button>
+        <span class="eyebrow">
+          {p.metadata.stage} / {p.metadata.quarter}
+        </span>
+        <h2 id={'title-' + p.slug}>{p.title}</h2>
+        <p class="dek">{p.summary}</p>
+        <div class="prose" set:html={renderMarkdown(p.content)} />
+      </dialog>
+    ))}
+  </section>
+</Layout>
