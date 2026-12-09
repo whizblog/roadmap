@@ -9,19 +9,20 @@ const stages = ['Exploring', 'Planned', 'Building', 'Shipped'],
 ---
 
 <Layout>
-  <section class="roadmap-masthead container">
-    <div>
-      <span class="eyebrow">NORTHSTAR / A FICTIONAL PRODUCT ROADMAP</span>
-      <h1>
-        A little direction.
-        <br />A lot of possibility.
-      </h1>
+  <div class="task-bar container">
+    <h1>Product roadmap</h1>
+    <div class="task-tools">
+      <label>
+        Find a feature <input id="feature-search" type="search" />
+      </label>
+      <button id="roadmap-layout" aria-pressed="false">
+        List view
+      </button>
+      <label>
+        <input id="watched-only" type="checkbox" /> Watching
+      </label>
     </div>
-    <p>
-      What we’re considering, what we’re making, and what has found its way out
-      into the world.
-    </p>
-  </section>
+  </div>
   <section class="container roadmap-app" id="collection">
     <div class="roadmap-toolbar">
       <label for="roadmap-filter">
@@ -62,6 +63,13 @@ const stages = ['Exploring', 'Planned', 'Building', 'Shipped'],
                       <button data-open={p.slug}>{p.title}</button>
                     </h3>
                     <p>{p.summary}</p>
+                    <button
+                      class="feature-watch"
+                      data-watch={p.slug}
+                      aria-pressed="false"
+                    >
+                      Watch feature
+                    </button>
                     <footer>
                       {p.metadata.quarter}
                       <a href={withBase('/entry/' + p.slug + '/')}>
@@ -100,4 +108,9 @@ const stages = ['Exploring', 'Planned', 'Building', 'Shipped'],
       </dialog>
     ))}
   </section>
+  <script
+    is:inline
+    type="module"
+    src={withBase('/workspace.js?v=task2')}
+  ></script>
 </Layout>

@@ -10,7 +10,15 @@ if (filter) {
     let count = 0;
     for (const card of document.querySelectorAll('[data-feature]')) {
       card.hidden =
-        filter.value !== 'all' && card.dataset.theme !== filter.value;
+        (filter.value !== 'all' && card.dataset.theme !== filter.value) ||
+        !card.textContent
+          .toLowerCase()
+          .includes(
+            document.getElementById('feature-search').value.toLowerCase(),
+          ) ||
+        (document.getElementById('watched-only').checked &&
+          card.querySelector('[data-watch]').getAttribute('aria-pressed') !==
+            'true');
       if (!card.hidden) count++;
     }
     for (const column of document.querySelectorAll('.board-column'))
@@ -21,5 +29,6 @@ if (filter) {
     document.getElementById('board-empty').hidden = count > 0;
   }
   filter.addEventListener('change', update);
+  document.addEventListener('task:filter', update);
   update();
 }
